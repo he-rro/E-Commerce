@@ -1,40 +1,46 @@
-const menu = document.getElementById("mobile");
-const navbar = document.getElementById("#navbar");
-// const mobileMenu = document.getElementById("mobile-menu");
+const navbar = document.getElementById("navbar");
+const menu = document.getElementById("menu");
 
-// menu.addEventListener("click", () => {
-//   mobileMenu.classList.toggle("active");
-// });
+// OPEN AND CLOSE MOBILE MENU
 
-// if (window.innerWidth <= 768) {
-//   menu.addEventListener("click", () => {
-//     mobileMenu.classList.toggle("active");
-//   });
-// }
-
-// function toggleMenu() {
-//   if (menu.style.display === "none") {
-//     menu.style.display = "block";
-//     navbar.style.right = "-300px";
-//   } else {
-//     menu.style.display = "none";
-//     navbar.style.right = "0";
-//   }
-// }
-
-// function closeMenu() {
-//   menu.style.display = "none";
-//   navbar.style.right = "0";
-// }
 function toggleMenu() {
-  if (navbar.style.right === "-300px") {
-    navbar.style.right = "0";
-  } else {
-    navbar.style.right = "-300px";
-  }
+  navbar.classList.toggle("active");
+
+  const isOpen = navbar.classList.contains("active");
+
+  menu.classList.toggle("fa-bars", !isOpen);
+
+  menu.classList.toggle("fa-xmark", isOpen);
 }
 
-// function closeMenu() {
-//   menu.style.display = "none";
-//   navbar.style.right = "0";
-// }
+// CLOSE MENU WHEN CLICKING A NAVIGATION LINK
+
+const navLinks = document.querySelectorAll("#navbar a");
+
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    closeMenu();
+  });
+});
+
+// CLOSE MENU FUNCTION
+
+function closeMenu() {
+  navbar.classList.remove("active");
+
+  menu.classList.remove("fa-xmark");
+
+  menu.classList.add("fa-bars");
+}
+
+// CLOSE MENU WHEN PRESSING ESCAPE
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    closeMenu();
+  }
+});
+
+// MENU BUTTON EVENT
+
+menu.addEventListener("click", toggleMenu);

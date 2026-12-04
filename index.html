@@ -3,84 +3,119 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>E - Commerce</title>
+
+    <title>E-Commerce Store</title>
+
     <link rel="stylesheet" href="style.css" />
+
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-    
   </head>
+
   <body>
+    <!-- HEADER -->
+
     <section id="header">
-      <a href="#" class="logo"
-        ><img src="img/logo.png" class="logo" alt="Logo"
-      /></a>
-      <div>
-        <ul id="navbar">
-          <li><a class="active" href="index.html">Home</a></li>
-          <li><a href="shop.html">Shop</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li>
-            <a href="Cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
-          </li>
-        </ul>
-      </div>
+      <a href="#" class="logo">
+        <img src="img/logo.png" alt="Logo" />
+      </a>
+
+      <ul id="navbar">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+
+        <li class="desktop-cart">
+          <a href="#">
+            <i class="fa-solid fa-bag-shopping"></i>
+          </a>
+        </li>
+      </ul>
+
       <div id="mobile">
-        <a href="Cart.html"><i class="fa-solid fa-bag-shopping"></i></a>
-        <i id="menu" onclick="toggleMenu()" class="fa-solid fa-bars"></i>
+        <a href="#">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </a>
+
+        <i id="menu" class="fa-solid fa-bars"></i>
+      </div>
     </section>
+
+    <!-- HERO SECTION -->
 
     <section id="hero">
       <h4>Welcome to our E-Commerce Store</h4>
+
       <h2>Shop the Latest Trends</h2>
+
       <h1>Discover Your Style</h1>
+
       <p>
-        Explore our curated collection of the latest fashion trends <br />
-        and find your unique style. From casual wear to elegant outfits, <br />
-        we have something for everyone.
+        Explore our curated collection of the latest fashion trends and find
+        your unique style. From casual wear to elegant outfits, we have
+        something for everyone.
       </p>
+
       <button>Shop Now</button>
     </section>
 
+    <!-- FEATURES -->
+
     <section id="feature" class="section-p1">
       <div class="fe-box">
-        <img src="/img/features/freeShipping.png" alt="freeshipping" />
+        <img src="img/features/freeShipping.png" alt="Free Shipping" />
         <h6>Free Shipping</h6>
       </div>
+
       <div class="fe-box">
-        <img src="/img/features/saveMoney.png" alt="saveMoney" />
+        <img src="img/features/saveMoney.png" alt="Save Money" />
         <h6>Save Money</h6>
       </div>
+
       <div class="fe-box">
-        <img src="/img/features/promotions.png" alt="Promotions" />
+        <img src="img/features/promotions.png" alt="Promotions" />
         <h6>Promotions</h6>
       </div>
+
       <div class="fe-box">
-        <img src="/img/features/discounts.png" alt="discounts" />
+        <img src="img/features/discounts.png" alt="Discounts" />
         <h6>Discount Offers</h6>
       </div>
+
       <div class="fe-box">
-        <img src="/img/features/onlinePayment.png" alt="onlinePayment" />
+        <img src="img/features/onlinePayment.png" alt="Online Payment" />
         <h6>Online Payment</h6>
       </div>
+
       <div class="fe-box">
-        <img src="/img/features/satisfications.png" alt="satisfications" />
+        <img
+          src="img/features/satisfications.png"
+          alt="Customer Satisfaction"
+        />
         <h6>Customer Satisfaction</h6>
       </div>
     </section>
 
+    <!-- FEATURED PRODUCTS -->
+
     <section id="product1" class="section-p1">
       <h2>Featured Products</h2>
+
       <p>Check out our featured products of the month</p>
+
       <div class="pro-container">
         <div class="pro">
-          <img src="img/products/p9.png" alt="a bag" />
+          <img src="img/products/p9.png" alt="High Heel Shoes" />
+
           <div class="des">
             <span>Puma</span>
-            <h5>chic Woman High Hill</h5>
+
+            <h5>Chic Woman High Heel</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -88,16 +123,21 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>78$</h4>
+
+            <h4>$78</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
 
         <div class="pro">
-          <img src="img/products/p2.png" alt="a bag" />
+          <img src="img/products/p2.png" alt="Shoulder Bag" />
+
           <div class="des">
-            <span>Tommy Helton</span>
-            <h5>chic small Shoulder bag</h5>
+            <span>Tommy Hilfiger</span>
+
+            <h5>Chic Small Shoulder Bag</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -105,16 +145,21 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>70$</h4>
+
+            <h4>$70</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
 
         <div class="pro">
-          <img src="img/products/p3.png" alt="a bag" />
+          <img src="img/products/p3.png" alt="Handmade Bag" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>chic small Tiny hand made bags</h5>
+
+            <h5>Chic Small Handmade Bags</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -122,16 +167,21 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>88$</h4>
+
+            <h4>$88</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
 
         <div class="pro">
-          <img src="img/products/p4.png" alt="a bag" />
+          <img src="img/products/p4.png" alt="Handbag Set" />
+
           <div class="des">
-            <span>Tommy Helton</span>
-            <h5>hand bag Set</h5>
+            <span>Tommy Hilfiger</span>
+
+            <h5>Handbag Set</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -139,15 +189,21 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>98$</h4>
+
+            <h4>$98</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
+
         <div class="pro">
-          <img src="img/products/p5.png" alt="a bag" />
+          <img src="img/products/p5.png" alt="Flat Shoes" />
+
           <div class="des">
-            <span>Tommy Helton</span>
-            <h5>Flat Woman Shoes with a Sunglass</h5>
+            <span>Tommy Hilfiger</span>
+
+            <h5>Flat Shoes with Sunglasses</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -155,15 +211,21 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>73$</h4>
+
+            <h4>$73</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
+
         <div class="pro">
-          <img src="img/products/p6.png" alt="a bag" />
+          <img src="img/products/p6.png" alt="Bag and Heels Set" />
+
           <div class="des">
-            <span>Tommy Helton</span>
-            <h5>chic set of hand bag and High Heels with Accessories</h5>
+            <span>Tommy Hilfiger</span>
+
+            <h5>Handbag and High Heels Set</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -171,15 +233,21 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>110$</h4>
+
+            <h4>$110</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
+
         <div class="pro">
-          <img src="img/products/p7.png" alt="a bag" />
+          <img src="img/products/p7.png" alt="Medium Handbag" />
+
           <div class="des">
-            <span>Tommy Helton</span>
-            <h5>chic and Elegance Medium hand bag</h5>
+            <span>Tommy Hilfiger</span>
+
+            <h5>Chic Medium Handbag</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -187,15 +255,21 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>65$</h4>
+
+            <h4>$65</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
+
         <div class="pro">
-          <img src="img/products/p8.png" alt="a bag" />
+          <img src="img/products/p8.png" alt="School Backpack" />
+
           <div class="des">
-            <span>Tommy Helton</span>
-            <h5>School back bag</h5>
+            <span>Tommy Hilfiger</span>
+
+            <h5>School Backpack</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -203,28 +277,40 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>60$</h4>
+
+            <h4>$60</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping pro1-cart"></i>
         </div>
       </div>
     </section>
+
+    <!-- MAIN BANNER -->
 
     <section id="banner" class="section-m1">
       <h5>Special Offers</h5>
+
       <h2>Get <span>20% off</span> on your first purchase!</h2>
+
       <button class="normal">Explore Now</button>
     </section>
 
+    <!-- NEW ARRIVALS -->
+
     <section id="arrivals" class="section-p1">
       <h2>New Arrivals</h2>
+
       <p>Check out the latest additions to our store!</p>
+
       <div class="arr-container">
         <div class="arr">
-          <img src="img/arrivals/p1.png" alt="" />
+          <img src="img/arrivals/p1.png" alt="Mini Handbag" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>small mini hand bag</h5>
+            <h5>Small Mini Handbag</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -232,16 +318,20 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>69$</h4>
+
+            <h4>$69</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
 
         <div class="arr">
-          <img src="img/arrivals/p2.png" alt="" />
+          <img src="img/arrivals/p2.png" alt="Flat Shoes Set" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>Flat shoes set with Sunglass</h5>
+            <h5>Flat Shoes Set with Sunglasses</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -249,32 +339,20 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>50$</h4>
+
+            <h4>$50</h4>
           </div>
-          <i class="fa-solid fa-cart-shopping arr-cart"></i>
-        </div>
-        <div class="arr">
-          <img src="img/arrivals/p3.png" alt="" />
-          <div class="des">
-            <span>M&K</span>
-            <h5>hand bag black set with High Heels</h5>
-            <div class="star">
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-              <i class="fa-solid fa-star"></i>
-            </div>
-            <h4>85$</h4>
-          </div>
+
           <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
 
         <div class="arr">
-          <img src="img/arrivals/p4.png" alt="" />
+          <img src="img/arrivals/p3.png" alt="Black Handbag Set" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>large hand bags set</h5>
+            <h5>Black Handbag with High Heels</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -282,16 +360,20 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>80$</h4>
+
+            <h4>$85</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
 
         <div class="arr">
-          <img src="img/arrivals/p5.png" alt="" />
+          <img src="img/arrivals/p4.png" alt="Large Handbags" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>school back bag set</h5>
+            <h5>Large Handbag Set</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -299,16 +381,20 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>90$</h4>
+
+            <h4>$80</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
 
         <div class="arr">
-          <img src="img/arrivals/p6.png" alt="" />
+          <img src="img/arrivals/p5.png" alt="School Backpack Set" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>small black hand bag</h5>
+            <h5>School Backpack Set</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -316,16 +402,20 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>66$</h4>
+
+            <h4>$90</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
 
         <div class="arr">
-          <img src="img/arrivals/p7.png" alt="" />
+          <img src="img/arrivals/p6.png" alt="Black Handbag" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>red High Heels</h5>
+            <h5>Small Black Handbag</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -333,16 +423,20 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>62$</h4>
+
+            <h4>$66</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
 
         <div class="arr">
-          <img src="img/arrivals/p8.png" alt="" />
+          <img src="img/arrivals/p7.png" alt="Red High Heels" />
+
           <div class="des">
             <span>M&K</span>
-            <h5>shoulder hand bag</h5>
+            <h5>Red High Heels</h5>
+
             <div class="star">
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
@@ -350,123 +444,182 @@
               <i class="fa-solid fa-star"></i>
               <i class="fa-solid fa-star"></i>
             </div>
-            <h4>49$</h4>
+
+            <h4>$62</h4>
           </div>
+
           <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
 
-        
+        <div class="arr">
+          <img src="img/arrivals/p8.png" alt="Shoulder Handbag" />
+
+          <div class="des">
+            <span>M&K</span>
+            <h5>Shoulder Handbag</h5>
+
+            <div class="star">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+
+            <h4>$49</h4>
+          </div>
+
+          <i class="fa-solid fa-cart-shopping arr-cart"></i>
         </div>
       </div>
     </section>
+
+    <!-- TWO BANNERS -->
 
     <section id="sm-banners" class="section-p1">
       <div class="banner-box">
         <h3>Big Sale</h3>
-          <h2>Up to 50% off on selected items</h2>
-          <span>the best deals of the season</span>
-          <button class="white">Shop Now</button>
+
+        <h2>Up to 50% off on selected items</h2>
+
+        <span>The best deals of the season</span>
+
+        <button class="white">Shop Now</button>
       </div>
-      <div class="banner-box ">
+
+      <div class="banner-box">
         <h3>New Arrivals</h3>
-          <h2>Discover the Latest Trends</h2>
-          <span>fresh styles just for you</span>
-          <button class="white">Explore Now</button>
+
+        <h2>Discover the Latest Trends</h2>
+
+        <span>Fresh styles just for you</span>
+
+        <button class="white">Explore Now</button>
       </div>
     </section>
+
+    <!-- TEXT BANNERS -->
 
     <section id="txt-banners" class="section-p1">
       <div class="banner-box">
         <h2>Limited Time Offer</h2>
+
         <h3>Get 30% off on your first purchase</h3>
       </div>
+
       <div class="banner-box">
         <h2>Exclusive Collection</h2>
+
         <h3>Shop the Latest Fashion Trends</h3>
       </div>
+
       <div class="banner-box">
         <h2>Seasonal Sale</h2>
+
         <h3>Don't Miss Our Exclusive Discounts</h3>
       </div>
-     
     </section>
+
+    <!-- NEWSLETTER -->
 
     <section id="newsletter" class="section-p1 section-m1">
       <div class="news-txt">
         <h3>Subscribe to Our Newsletter</h3>
-        <p>Get the latest updates and <span>exclusive offers</span>.</p>
+
+        <p>
+          Get the latest updates and
+          <span>exclusive offers</span>.
+        </p>
       </div>
+
       <form class="news-form">
-        <input type="email" name="userEmail" placeholder="Enter your email" required />
+        <input
+          type="email"
+          name="userEmail"
+          placeholder="Enter your email"
+          required
+        />
+
         <button type="submit" class="normal">Subscribe</button>
       </form>
     </section>
 
-    <footer class="section-p1" >
-<div class="footer-col">
-       <img  class="logo" src="img/logo.png" alt="">
-       <h4>Contact Us</h4>
-       <p><strong>Email:</strong> support@example.com</p>
-       <p><strong>Phone:</strong> +1 234 567 890</p>
-       <p><strong>Address:</strong> 123 Main St, Anytown, USA</p>
-       <div class="socials">
-         <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-         <a href="#"><i class="fa-brands fa-twitter"></i></a>
-         <a href="#"><i class="fa-brands fa-instagram"></i></a>
-         <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-       </div>
-     </div>
+    <!-- FOOTER -->
 
-     <div class="footer-col">
-       <h4>About</h4>
-       <a href="#about">About Us</a>
-       <a href="#privacy">Privacy Policy</a>
-       <a href="#terms">Terms & Conditions</a>
-       <a href="#delivery">Delivery Information</a>
-       <a href="#contact">Contact Us</a>
-
-     </div>
+    <footer class="section-p1">
       <div class="footer-col">
-       <h4>My Account</h4>
-       <a href="#login">Login</a>
-       <a href="#cart">View Cart</a>
-       <a href="#orders">Track My Orders</a>
-       <a href="#wishlist">My Wishlist</a>
-       <a href="#help">Help</a>
+        <img class="footer-logo" src="img/logo.png" alt="Logo" />
 
-     </div>
-     <div class="footer-col">
-       <h4>Install Apps</h4>
-       <p>from App Store or Google Play</p>
-       <div class="app-logos">
-         <img src="img/footer/1.png" alt="App Store">
-         <img src="img/footer/2.png" alt="Google Play">
-       </div>
-       <div class="app-pays">
-         <p>Secure payments via:</p>
-         <img src="img/footer/3.png" alt="App Store">
+        <h4>Contact Us</h4>
 
-       </div>
-     </div>
-     <div class="copyright">
-       <p>&copy; 2023 E-Commerce. All rights reserved.</p>
-     </div>
+        <p><strong>Email:</strong> support@example.com</p>
+
+        <p><strong>Phone:</strong> +1 234 567 890</p>
+
+        <p><strong>Address:</strong> 123 Main St, Anytown, USA</p>
+
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>About</h4>
+
+        <a href="#about">About Us</a>
+
+        <a href="#privacy">Privacy Policy</a>
+
+        <a href="#terms">Terms & Conditions</a>
+
+        <a href="#delivery">Delivery Information</a>
+
+        <a href="#contact">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>My Account</h4>
+
+        <a href="#login">Login</a>
+
+        <a href="#cart">View Cart</a>
+
+        <a href="#orders">Track My Orders</a>
+
+        <a href="#wishlist">My Wishlist</a>
+
+        <a href="#help">Help</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Install Apps</h4>
+
+        <p>From App Store or Google Play</p>
+
+        <div class="app-logos">
+          <img src="img/footer/1.png" alt="App Store" />
+
+          <img src="img/footer/2.png" alt="Google Play" />
+        </div>
+
+        <div class="app-pays">
+          <p>Secure payments via:</p>
+
+          <img src="img/footer/3.png" alt="Payment Methods" />
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>&copy; 2023 E-Commerce. All rights reserved.</p>
+      </div>
     </footer>
 
     <script src="script.js"></script>
   </body>
 </html>
-
-
- <!-- <div class="footer-content">
-        <h3>About Us</h3>
-        <p>Learn more about our story and values.</p>
-      </div>
-      <div class="footer-content">
-        <h3>Customer Service</h3>
-        <p>Get help with your orders and returns.</p>
-      </div>
-      <div class="footer-content">
-        <h3>Follow Us</h3>
-        <p>Stay connected on social media.</p>
-      </div> -->
