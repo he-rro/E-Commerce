@@ -44,3 +44,13 @@ document.addEventListener("keydown", (event) => {
 // MENU BUTTON EVENT
 
 menu.addEventListener("click", toggleMenu);
+// CLOSE MENU WHEN CLICKING OUTSIDE THE MENU
+
+document.addEventListener("click", (event) => {
+  const clickedInsideMenu = navbar.contains(event.target);
+  const clickedMenuButton = menu.contains(event.target);
+
+  if (!clickedInsideMenu && !clickedMenuButton) {
+    closeMenu();
+  }
+});
